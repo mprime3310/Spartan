@@ -1,0 +1,28 @@
+﻿
+> rest-express@1.0.0 dev
+> NODE_ENV=development tsx server/index.ts
+
+node.exe : 'NODE_ENV' 
+is not recognized as an 
+internal or external 
+command,
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" "
+C:\Users\ADMIN\AppData\R
+oaming\ ...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified  
+  : ('NODE_ENV' is n.   
+ ..ternal command,:S    
+tring) [], RemoteEx    
+ception
+    + FullyQualifiedErr 
+   orId : NativeComman  
+  dError
+ 
+operable program or 
+batch file.
